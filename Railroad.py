@@ -20,7 +20,7 @@ class RailNode():
         self.children = childrens
 
     def __lt__(self, other):
-        return (self.realdist + self.GC) - (other.realdist + other.GC)
+        return (self.realdist + self.GC) < (other.realdist + other.GC)
 
 
 def calcd(y1, x1, y2, x2):
